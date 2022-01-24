@@ -1,7 +1,7 @@
 SYS-255
 
 
-# pfsense configuration
+### pfsense configuration
 * Leave setup wizard blank except:
 1. Hostname: fw1-grant
 2. Domain: grant.local
