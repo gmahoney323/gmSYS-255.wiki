@@ -14,3 +14,13 @@
 * WAN - Wide Area Network
 * LAN address is 10.0.5.2
 * VM's network is the fw01 network
+
+## Lab 02 Notes 1/30/2022
+* to change ipv4 config on vm:
+1. right click on ethernet icon in the bottom right
+2. go to ethernet tab in settings
+3. click on ethernet0, properties
+4. select ipv4 from the list
+5. enter corresponding ipv4 information and save
+* anytime a new system joins the domain, it must refer to the domains dns server
+** make sure to update a system's dns to match the new domain
