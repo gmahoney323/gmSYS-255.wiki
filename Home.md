@@ -23,4 +23,4 @@
 4. select ipv4 from the list
 5. enter corresponding ipv4 information and save
 * anytime a new system joins the domain, it must refer to the domains dns server
-** make sure to update a system's dns to match the new domain
+* * make sure to update a system's dns to match the new domain
