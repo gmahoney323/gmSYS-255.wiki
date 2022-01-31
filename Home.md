@@ -24,3 +24,4 @@
 5. enter corresponding ipv4 information and save
 * anytime a new system joins the domain, it must refer to the domains dns server
  * make sure to update a system's dns to match the new domain
+* shared admin accounts should be avoided at all costs
