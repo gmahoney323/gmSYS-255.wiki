@@ -35,3 +35,12 @@
     * cat - list file contents
     * chown - change owner of file
     * echo - move data into file
+
+## Nmtui
+### setting up a connection
+* type nmtui
+* edit connection
+* set ipv4 configuration to manual
+* set the assigned ip address, gateway, dns server, and search domains according to network assignments
+* navigate to and press ok
+* save changes by exiting nmtui
