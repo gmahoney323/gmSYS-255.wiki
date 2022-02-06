@@ -33,3 +33,5 @@
     * mkdir - make new directory
     * pwd - display current working directory
     * cat - list file contents
+    * chown - change owner of file
+    * echo - move data into file
