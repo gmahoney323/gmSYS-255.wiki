@@ -26,3 +26,10 @@
  * make sure to update a system's dns to match the new domain
 * domain admins have power over AD domain, but local admins have power over items in the OS but not the AD domain
 * shared admin accounts should be avoided at all costs
+
+## Lab 03 Notes 2/6/2022
+* Useful Linux commands:
+    * man [command] - display information about command
+    * mkdir - make new directory
+    * pwd - display current working directory
+    * cat - list file contents
