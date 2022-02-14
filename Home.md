@@ -51,4 +51,4 @@
 * groupadd - add a new group
 * chgrp - change the group that a file/directory belongs to
 * chmod - change file permissions
-* * example: chmod o-rwx /exampledir/ = remove (r)ead, (w)rite, and (e)xecute from other users
+* * example: chmod o-rwx /exampledir/ = remove (r)ead, (w)rite, and e(x)ecute from (o)ther users
