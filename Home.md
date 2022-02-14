@@ -52,3 +52,10 @@
 * chgrp - change the group that a file/directory belongs to
 * chmod - change file permissions
 * * example: chmod o-rwx /exampledir/ = remove (r)ead, (w)rite, and e(x)ecute from (o)ther users
+
+## Securing SSH
+### How to prevent root login using ssh
+* nano /etc/ssh/sshd_config
+* scroll down to PermitRootLogin yes
+* change yes to no
+* uncomment the line by removing the beginning #
