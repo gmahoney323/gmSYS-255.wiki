@@ -44,3 +44,11 @@
 * set the assigned ip address, gateway, dns server, and search domains according to network assignments
 * navigate to and press ok
 * save changes by exiting nmtui
+
+## Linux File Permissions
+* chown - change ownership of a file
+* useradd - add a new user
+* groupadd - add a new group
+* chgrp - change the group that a file/directory belongs to
+* chmod - change file permissions
+* * example: chmod o-rwx /exampledir/ = remove (r)ead, (w)rite, and (e)xecute from other users
