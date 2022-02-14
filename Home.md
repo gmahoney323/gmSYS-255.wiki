@@ -59,3 +59,7 @@
 * scroll down to PermitRootLogin yes
 * change yes to no
 * uncomment the line by removing the beginning #
+
+## Lab 04 Notes 2/13/2022
+* DHCP
+    * test?
