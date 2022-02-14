@@ -51,7 +51,7 @@
 * groupadd - add a new group
 * chgrp - change the group that a file/directory belongs to
 * chmod - change file permissions
-* * example: chmod o-rwx /exampledir/ = remove (r)ead, (w)rite, and e(x)ecute from (o)ther users
+    * example: chmod o-rwx /exampledir/ = remove (r)ead, (w)rite, and e(x)ecute from (o)ther users
 
 ## Securing SSH
 ### How to prevent root login using ssh
@@ -62,4 +62,9 @@
 
 ## Lab 04 Notes 2/13/2022
 * DHCP
-    * test?
+    * reserves a range of ip addresses to assign to clients using DHCP
+    * discover -> offer -> request -> acknowledge
+        * first packet sent is broadcasted DHCP discover from the client
+        * second packet is DHCP offer sent from the server, offering a lease to the client
+        * third packet is a DHCP request, requesting the address offered in the offer message
+        * fourth packet is a DHCP acknowledgement
