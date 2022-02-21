@@ -68,3 +68,24 @@
         * second packet is DHCP offer sent from the server, offering a lease to the client
         * third packet is a DHCP request, requesting the address offered in the offer message
         * fourth packet is a DHCP acknowledgement
+
+## Exam Study plan
+* Lectures / Readings
+    * Module 2
+        * DNS / ADDS: https://docs.google.com/presentation/d/1dLnwyVvDKfKANSaX-sB0j8CPt2KHlumnlUib_xDbRWo/edit#slide=id.p
+        * Story of Linux: https://www.youtube.com/watch?v=XMm0HsmOTFI
+        * Mastering Windows Server 2019
+    * Module 3
+        * Linux: https://docs.google.com/presentation/d/1zqbklKmIdlrFBm6SceYJxk_getvmBTmk3tgmWwnrQHM/edit
+        * DHCP Explained: https://www.youtube.com/watch?v=S43CFcpOZSI
+    * Module 4
+        * DHCP + SSH + Linux Permissions: https://docs.google.com/presentation/d/1771y_k4uFgXqfzB1I5qwT9X9tJ4Z3AcTQPAYE8-Dkss/edit#slide=id.g26a81aa544_0_150
+    * Module 5
+        ADDS-Group Policy: https://docs.google.com/presentation/d/1_RdqIv23B6bxD-3qNuOv9PpW3QkYjENbWlGu89tkYEo/edit#slide=id.p3
+* Study plan
+    * Review the lecture slides
+    * Review submitted labs
+        * Where did I answer wrong frequently?
+        * Which areas did I succeed
+        * Are there any lab topics I am still unfamiliar with
+            * If so, then review the relevant chapter/slide for this problem
