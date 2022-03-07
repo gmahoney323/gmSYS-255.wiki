@@ -89,3 +89,16 @@
         * Which areas did I succeed
         * Are there any lab topics I am still unfamiliar with
             * If so, then review the relevant chapter/slide for this problem
+##Lab 6
+* https://activedirectorypro.com/map-network-drives-with-group-policy/
+* Mapping drives using GPO
+    * Open group policy management 
+    * create GPO in this domain and link it here
+    * Edit GPO
+    * Drive maps
+    * New > Mapped drive
+    * Set location to desired drive
+    * Common tab, targeting
+    * Select OU to be targeted (Sales)
+    * Apply and reboot computer
+
