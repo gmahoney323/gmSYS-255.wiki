@@ -89,6 +89,7 @@
         * Which areas did I succeed
         * Are there any lab topics I am still unfamiliar with
             * If so, then review the relevant chapter/slide for this problem
+
 ##Lab 6
 * https://activedirectorypro.com/map-network-drives-with-group-policy/
 * Mapping drives using GPO
