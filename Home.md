@@ -103,3 +103,12 @@
     * Select OU to be targeted (Sales)
     * Apply and reboot computer
 
+## Apache Lab
+* install realmd:
+`sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
+* when joining a domain, you must use the domain admin username to login, not the local admin or root
+* to join a realm:
+`realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local`
+* to list the realms for this device:
+`realm list`
+
