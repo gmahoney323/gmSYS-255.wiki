@@ -111,4 +111,10 @@
 `realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local`
 * to list the realms for this device:
 `realm list`
+* apache
+    * install httpd
+    * add a port to the firewall: 
+`firewall-cmd --permanent -add-port=PORT/tcp`
+    * list allowed ports by firewall: 
+`firewall-cmd --list-all`
 
